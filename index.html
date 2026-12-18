@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nur Ramadhani Saputra | Web Developer & IoT</title>
+<meta name="description" content="Portofolio Nur Ramadhani Saputra, mahasiswa Sistem Informasi UPN Veteran Yogyakarta: web, jaringan, dan IoT.">
+<meta property="og:title" content="Portofolio Nur Ramadhani Saputra">
+<meta property="og:description" content="Web development, jaringan, dan IoT.">
+<meta name="theme-color" content="#151515">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23c4f451'/><text x='16' y='22' font-size='16' text-anchor='middle' font-family='sans-serif' font-weight='700'>N</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="top">
+  <a class="brand" href="#home">NRS<b>20</b></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigasi utama">
+    <a href="#about">Tentang</a>
+    <a href="#skills">Keahlian</a>
+    <a href="#projects">Proyek</a>
+    <a href="#journey">Perjalanan</a>
+    <a href="#certs">Sertifikat</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero wrap" id="home">
+  <div>
+    <h1>Nur Ramadhani <em>Saputra</em></h1>
+    <p class="lead">Mahasiswa Sistem Informasi yang membangun aplikasi web dan menghubungkannya dengan jaringan serta perangkat IoT.</p>
+    <p class="role">&gt; <span id="role">Web Development</span><i aria-hidden="true">_</i></p>
+    <p class="actions"><a class="btn" href="#projects">Lihat proyek saya</a><a class="btn alt" data-link="cv" hidden download>Unduh CV</a><a class="btn alt" href="#contact">Hubungi saya</a></p>
+  </div>
+  <figure class="win photo"><figcaption>nur_ramadhani.jpg</figcaption><img src="img/foto1.jpeg" alt="Foto Nur Ramadhani Saputra"></figure>
+</section>
+
+<section class="band light" id="about"><div class="wrap">
+  <h2>Tentang saya</h2>
+  <div class="two">
+    <div class="win note"><p class="bar">README.TXT</p>
+      <p>Saya mahasiswa Sistem Informasi di UPN “Veteran” Yogyakarta. Saya tertarik pada pengembangan web, jaringan komputer, dan Internet of Things.</p>
+      <p>Saya menikmati proses mempelajari teknologi baru, bereksperimen, dan membangun sesuatu yang bermanfaat.</p></div>
+    <dl class="facts">
+      <div><dt>Kuliah</dt><dd>Sistem Informasi, UPN “Veteran” Yogyakarta</dd></div>
+      <div><dt>Pengalaman</dt><dd>Magang PT Mega Karya Mandiri (Cargloss Group) 2025-2026</dd></div>
+      <div><dt>Fokus</dt><dd>Web development</dd></div>
+      <div><dt>Minat lain</dt><dd>Jaringan dan IoT</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <h2>Keahlian</h2>
+  <div class="skills">
+    <div class="win"><p class="bar">web</p><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>React</li><li>Python</li></ul></div>
+    <div class="win"><p class="bar">database &amp; tools</p><ul><li>MySQL</li><li>Git</li><li>GitHub</li></ul></div>
+    <div class="win"><p class="bar">jaringan &amp; hardware</p><ul><li>MikroTik</li><li>ESP32</li><li>Arduino</li><li>MQTT</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band light" id="projects"><div class="wrap">
+  <h2>Proyek</h2>
+  <div class="filters" role="group" aria-label="Saring proyek">
+    <button data-f="all" aria-pressed="true">Semua</button>
+    <button data-f="web" aria-pressed="false">Web</button>
+    <button data-f="iot" aria-pressed="false">IoT &amp; jaringan</button>
+    <button data-f="si" aria-pressed="false">Sistem Informasi</button>
+  </div>
+  <div class="projects">
+
+    <article class="win" data-c="web iot">
+      <p class="bar">limitix.sys</p>
+      <div class="proj-img"><img src="img/limitix.jpeg" alt="Tampilan aplikasi Limitix"></div>
+      <div class="body">
+        <h3>Limitix</h3>
+        <p>Aplikasi monitoring bandwidth berbasis Laravel dan Python.</p>
+        <small>Laravel, Python, MySQL</small>
+        <a data-link="limitix" hidden>Buka proyek Limitix</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web iot">
+      <p class="bar">smart_hydroponic.ino</p>
+      <div class="proj-img"><img src="img/ponikku.jpeg" alt="Tampilan proyek Smart Hydroponic"></div>
+      <div class="body">
+        <h3>Ponikku</h3>
+        <p>Monitoring hidroponik berbasis ESP32 dan MQTT.</p>
+        <small>ESP32, MQTT, Laravel</small>
+        <a data-link="hydro" hidden>Buka proyek Hydroponic</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web si">
+      <p class="bar">adariyah.db</p>
+      <div class="proj-img"><img src="img/adariyah.jpeg" alt="Tampilan aplikasi Adariyah"></div>
+      <div class="body">
+        <h3>Adariyah</h3>
+        <p>Sistem inventaris masjid berbasis Laravel.</p>
+        <small>Laravel, MySQL</small>
+        <a data-link="adariyah" hidden>Buka proyek Adariyah</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web">
+      <p class="bar">matdis_kelompok8</p>
+      <div class="proj-img"><img src="img/matdis.png" alt="Tampilan website Matdis Kelompok 8"></div>
+      <div class="body">
+        <h3>Matdis Kelompok 8</h3>
+        <p>Website pembelajaran materi komposisi fungsi untuk tugas proyek Matematika Diskrit.</p>
+        <small>HTML, CSS, JavaScript</small>
+        <a data-link="matdis" hidden>Buka proyek Matdis</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web si">
+      <p class="bar">ukk_baru</p>
+      <div class="proj-img"><img src="img/proj-ukk.jpg" alt="Tampilan aplikasi LaporPKL"></div>
+      <div class="body">
+        <h3>LaporPKL</h3>
+        <p>Website lapor PKL untuk siswa SMK: siswa melaporkan tempat PKL, guru memberi acc dan surat perizinan. Tugas akhir UKK.</p>
+        <small>PHP, Blade, Laravel, MySQL</small>
+        <a data-link="ukk" hidden>Buka proyek UKK</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web si">
+      <p class="bar">eazynn</p>
+      <div class="proj-img"><img src="img/eazyn.png" alt="Tampilan aplikasi Eazynn"></div>
+      <div class="body">
+        <h3>Eazynn</h3>
+        <p>Website perizinan murid di sekolah: siswa mengajukan izin, guru memilih menyetujui atau tidak.</p>
+        <small>JavaScript, SCSS, HTML, CSS</small>
+        <a data-link="eazynn" hidden>Buka proyek Eazynn</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web si">
+      <p class="bar">arms.sys</p>
+      <div class="proj-img"><img src="img/arms.jpeg" alt="Tampilan sistem ARMS"></div>
+      <div class="body">
+        <h3>ARMS</h3>
+        <p>Athena Racing Management System: sistem informasi bengkel racing untuk mengelola pesanan, pelanggan, antrian real-time, dan pemilihan layanan.</p>
+        <small>HTML, CSS, JavaScript</small>
+        <a data-link="arms" hidden>Buka proyek ARMS</a>
+      </div>
+    </article>
+
+    <article class="win" data-c="web">
+      <p class="bar">nrs_blog</p>
+      <div class="proj-img"><img src="img/blogger.png" alt="Tampilan NRS Blog"></div>
+      <div class="body">
+        <h3>NRS Blog</h3>
+        <p>Website pertama saya di Blogspot: artikel rekomendasi wisata Jogja.</p>
+        <small>Blogger, Blogspot</small>
+        <a data-link="blog" hidden>Buka NRS Blog</a>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<section class="band" id="journey"><div class="wrap">
+  <h2>Perjalanan</h2>
+  <ol class="time">
+    <li><h3>SMK Negeri 2 Depok Sleman (2022-2026)</h3><p>Mengenal dasar jaringan dan pemrograman.</p></li>
+    <li><h3>PT Mega Karya Mandiri (2025-2026)</h3><p>Magang di PT Mega Karya Mandiri (Cargloss Group) sebagai adminstrator dept gudang.</p></li>
+    <li><h3>Kuliah Sistem Informasi (2026-Sekarang)</h3><p>Memperluas perspektif teknologi di UPN “Veteran” Yogyakarta.</p></li>
+  </ol>
+</div></section>
+
+<section class="band light" id="certs"><div class="wrap">
+  <h2>Pengalaman &amp; Sertifikat</h2>
+  <div class="certs">
+
+    <article class="win cert">
+      <p class="bar">python_dasar.pdf</p>
+      <div class="cert-img"><img src="img/pythondasar.jpg" alt="Sertifikat Python Dasar Skilvul"></div>
+      <div class="cert-body">
+        <h3>Python Dasar</h3>
+        <p>Skilvul · 2023</p>
+        <small>ID: clk68uuy6059101qkmu05drbp</small>
+        <a data-link="cert1" hidden>Lihat sertifikat</a>
+      </div>
+    </article>
+
+    <article class="win cert">
+      <p class="bar">mtcna.pdf</p>
+      <div class="cert-img"><img src="img/mtcna.jpg" alt="Sertifikat MTCNA MikroTik"></div>
+      <div class="cert-body">
+        <h3>MTCNA</h3>
+        <p>MikroTik · 2025–2028</p>
+        <small>ID: 2505NA5908</small>
+        <a data-link="cert2" hidden>Lihat sertifikat</a>
+      </div>
+    </article>
+
+    <article class="win cert">
+      <p class="bar">kompetensi_lsp.pdf</p>
+      <div class="cert-img"><img src="img/cert-lsp.jpg" alt="Sertifikat Kompetensi LSP SMK Negeri 2 Depok Sleman"></div>
+      <div class="cert-body">
+        <h3>Sertifikat Kompetensi: Instalasi Komputasi Awan &amp; Perangkat Lunak dengan Database</h3>
+        <p>LSP SMK Negeri 2 Depok Sleman · 2025 (berlaku 3 tahun, s.d. 2028)</p>
+        <small>ID: N25 C 03 03 A 3312</small>
+        <a data-link="cert3" hidden>Lihat sertifikat</a>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<section class="band lime" id="contact"><div class="wrap">
+  <h2>Punya ide? Mari kita wujudkan.</h2>
+  <p>Saya terbuka untuk belajar dan berkolaborasi.</p>
+  <p class="actions"><a class="btn dark" data-link="email" hidden>Kirim email</a><a class="btn dark" data-link="github" hidden>GitHub</a><a class="btn dark" data-link="linkedin" hidden>LinkedIn</a><a class="btn dark" data-link="instagram" hidden>Instagram</a></p>
+  <p id="nocontact">Info kontak segera tersedia.</p>
+</div></section>
+</main>
+<footer class="wrap">© <span id="year"></span> Nur Ramadhani Saputra <a href="#home">Kembali ke atas</a></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
